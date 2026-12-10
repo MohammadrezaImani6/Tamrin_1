@@ -5,4 +5,6 @@ urlpatterns = [
     path("", index),
     path("about", about),
     path("contact", contact),
+    path("blog", blog),
+    path('blog-details',blog_details),
 ]

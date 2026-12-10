@@ -11,3 +11,11 @@ def about(request):
 
 def contact(request):
     return render(request, "website/contact.html")
+
+
+def blog(request):
+    return render(request, "blog/blog.html")
+
+
+def blog_details(request):
+    return render(request, "blog/blog-details.html")
