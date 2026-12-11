@@ -4,6 +4,6 @@ from .views import *
 app_name = "blog"
 
 urlpatterns = [
-    path("blog", blog, name="blog"),
-    path("blog-details", blog_details, name="blog-details"),
+    path("", blog, name="blog"),
+    path("/details", blog_details, name="blog-details"),
 ]
