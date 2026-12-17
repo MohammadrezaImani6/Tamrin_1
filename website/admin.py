@@ -1,4 +1,12 @@
 from django.contrib import admin
 from .models import Contact
 
-admin.site.register(Contact)
+
+class ContactAdmin(admin.ModelAdmin):
+    date_hierarchy = "created_date"
+    search_fields = ["email", "phone"]
+    list_display = ("full_name", "email", "phone", "created_date")
+    empty_value_display = "-empty-"
+
+
+admin.site.register(Contact, ContactAdmin)
