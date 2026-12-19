@@ -7,6 +7,7 @@ class ContactAdmin(admin.ModelAdmin):
     search_fields = ["email", "phone"]
     list_display = ("full_name", "email", "phone", "created_date")
     empty_value_display = "-empty-"
+    list_filter = ("email",)
 
 
 admin.site.register(Contact, ContactAdmin)
