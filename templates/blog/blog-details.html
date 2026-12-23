@@ -90,15 +90,11 @@
 
           <div class="ud-blog-details-action">
             <ul class="ud-blog-tags">
+              {% for cat in post.category.all %}
               <li>
-                <a href="javascript:void(0)">Design</a>
+                <a href="#">{{cat.name}}</a>
               </li>
-              <li>
-                <a href="javascript:void(0)">Development</a>
-              </li>
-              <li>
-                <a href="javascript:void(0)">Info</a>
-              </li>
+              {% endfor %}
             </ul>
             <div class="ud-blog-share">
               <h6>Share This Post</h6>
