@@ -26,7 +26,7 @@
         <div class="ud-single-blog">
           <div class="ud-blog-image">
             <a href="{% url 'blog:blog-details' pid=post.id %}">
-              <img src="{% static 'images/blog/blog-01.jpg' %}" alt="blog" />
+              <img src="{{post.image.url}}" alt="blog" />
             </a>
           </div>
           <div class="ud-blog-content">
